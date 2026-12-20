@@ -1,0 +1,10 @@
+ORGANIZATION_BLOCK MAIN:OB1
+TITLE=起保停电路 —— 启动保持停止（自锁）
+BEGIN
+Network 1
+//起保停：启动(I0.0)或自保持(Q0.0) 与 停止(I0.1常闭) 相与，输出控制电机接触器(Q0.0)
+	LD     I0.0
+	O      Q0.0
+	AN     I0.1
+	=      Q0.0
+END_ORGANIZATION_BLOCK
